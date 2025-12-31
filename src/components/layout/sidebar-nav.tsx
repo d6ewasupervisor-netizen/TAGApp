@@ -92,7 +92,7 @@ export function SidebarNav({ user }: SidebarNavProps) {
                   </SidebarGroupLabel>
                   {item.subItems.map((subItem) => (
                     <SidebarMenuItem key={subItem.href}>
-                      <Link href={subItem.href} legacyBehavior passHref>
+                      <Link href={subItem.href} passHref>
                         <SidebarMenuButton
                           isActive={pathname === subItem.href}
                           className="pl-8"
@@ -105,7 +105,7 @@ export function SidebarNav({ user }: SidebarNavProps) {
                 </SidebarGroup>
               ) : (
                 <SidebarMenuItem key={item.href}>
-                  <Link href={item.href} legacyBehavior passHref>
+                  <Link href={item.href} passHref>
                     <SidebarMenuButton isActive={pathname === item.href}>
                       <item.icon className="mr-2" />
                       {item.label}
